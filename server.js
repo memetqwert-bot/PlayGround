@@ -1,0 +1,3 @@
+const http=require('http'),fs=require('fs'),path=require('path');
+const root=path.join(__dirname,'public');
+http.createServer((req,res)=>{let u=decodeURIComponent(req.url.split('?')[0]); if(u==='/' )u='/index.html'; const p=path.join(root,u); if(!p.startsWith(root)||!fs.existsSync(p)){res.statusCode=404;return res.end('Not found')} const ext=path.extname(p); const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.png':'image/png','.jpg':'image/jpeg'}; res.setHeader('Content-Type',types[ext]||'application/octet-stream');fs.createReadStream(p).pipe(res)}).listen(3002,'0.0.0.0',()=>console.log('Server 3002'));

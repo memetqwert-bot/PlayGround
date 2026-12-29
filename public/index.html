@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>NEON DUEL</title><link rel="stylesheet" href="styles.css"></head><body>
+<div id="game"><canvas id="c"></canvas>
+<div id="scan"></div><div id="topBar"><div id="mode">★ 1V1 TRAINING</div><div id="map">ARENA 04 // SKYRISE</div></div>
+<div id="timer">02:00</div><div id="roundBadge">ROUND 1</div>
+<div id="leftHud" class="hud"><div class="portrait heroP">V</div><div class="bars"><b>VANGUARD</b><div class="health"><i id="pHealth"></i></div><div class="ult"><i id="pUlt"></i></div></div></div>
+<div id="rightHud" class="hud enemyHud"><div class="bars"><b>RONIN</b><div class="health"><i id="eHealth"></i></div><div class="ult"><i id="eUlt"></i></div></div><div class="portrait enemyP">R</div></div>
+<div id="score"><span id="pScore">0</span><em>—</em><span id="eScore">0</span></div>
+<div id="crosshair"><i></i><i></i><i></i><i></i></div><div id="hitmarker">×</div>
+<div id="damageFlash"></div><div id="killfeed"><div><b>VANGUARD</b>  <span>RONIN</span></div></div>
+<div id="abilityBar"><div class="ability" id="a1"><kbd>Q</kbd><div class="abicon blade">⌁</div><b>Pulse Blade</b><small></small></div><div class="ability" id="a2"><kbd>SHIFT</kbd><div class="abicon dash">➜</div><b>Dash</b><small></small></div><div class="ability" id="a3"><kbd>E</kbd><div class="abicon shield">⬡</div><b>Barrier</b><small></small></div><div class="ability ultBtn" id="a4"><kbd>X</kbd><div class="abicon ult">◉</div><b>Overdrive</b><small></small></div></div>
+<div id="start"><div class="logo"><span>NEON</span><b>DUEL</b></div><div class="tag">BEST OF 5 // TRAINING PROTOCOL</div><button id="play">ENTER ARENA</button><div class="controls">WASD MOVE &nbsp;·&nbsp; MOUSE AIM &nbsp;·&nbsp; CLICK FIRE &nbsp;·&nbsp; Q / SHIFT / E ABILITIES</div></div>
+<div id="mobile"><button data-key="KeyW">▲</button><button data-key="KeyS">▼</button><button data-key="KeyA">◀</button><button data-key="KeyD">▶</button><button id="mf">FIRE</button></div>
+</div><script src="game.js"></script></body></html>
